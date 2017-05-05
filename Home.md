@@ -1,1 +1,1 @@
-[Blazegraph Setup]
+[[Blazegraph Setup]]
