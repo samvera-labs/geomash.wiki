@@ -1,7 +1,6 @@
 # Install Blazegraph under Tomcat
 * Get the war file (​https://sourceforge.net/projects/bigdata/files/bigdata/2.1.4/):
-
-    wget https://downloads.sourceforge.net/project/bigdata/bigdata/2.1.4/blazegraph.war?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fbigdata%2Ffiles%2Fbigdata%2F2.1.4%2F&ts=1490662771&use_mirror=cytranet
+`wget https://downloads.sourceforge.net/project/bigdata/bigdata/2.1.4/blazegraph.war?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fbigdata%2Ffiles%2Fbigdata%2F2.1.4%2F&ts=1490662771&use_mirror=cytranet`
 
 * Rename to <whatever_you_want_the_app_called>.war. I'll use an example of blazegraph.war for this.
 
