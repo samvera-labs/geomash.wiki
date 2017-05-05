@@ -20,7 +20,7 @@
 
     `unzip full.zip`
 
-* Push the content to Blazegraph under the context of something like http://vocab.getty.edu/tgn. This commend should be like:
+* Push the content to Blazegraph under the context of something like http://vocab.getty.edu/tgn. This command should be like:
 
 `curl -H 'Content-Type: text/turtle' --upload-file TGNOut_Full.nt -X POST "http://localhost/blazegraph/sparql?context-uri=http://vocab.getty.edu/tgn"`
 
@@ -33,7 +33,7 @@
 
     `unzip full.zip`
 
-* Push the content to Blazegraph under the context of something like http://vocab.getty.edu/aat. This commend should be like:
+* Push the content to Blazegraph under the context of something like http://vocab.getty.edu/aat. This command should be like:
 
 `curl -H 'Content-Type: text/turtle' --upload-file AATOut_Full.nt -X POST "http://localhost/blazegraph/sparql?context-uri=http://vocab.getty.edu/aat"`
 
