@@ -9,13 +9,15 @@
 
 * Give correct permissions to the war file
 
-( Restart tomcat and blazegraph should be accessible at: <url>/blazegraph
+* Restart tomcat and blazegraph should be accessible at: <url>/blazegraph
 
 # Install TGN Vocabulary
 ## Warning: This is a 40 GB dataset. This can take over a day to post.
 
 * Get the full vocabulary download and unzip it:
+
     `wget http://vocab.getty.edu/dataset/tgn/full.zip`
+
     `unzip full.zip`
 
 * Push the content to Blazegraph under the context of something like http://vocab.getty.edu/tgn. This commend should be like:
@@ -27,8 +29,9 @@
 # Install AAT Vocabulary
 * Get the full vocabulary download and unzip it:
 
-    `wget http://vocab.getty.edu/dataset/aat/full.zip
-    unzip full.zip`
+    `wget http://vocab.getty.edu/dataset/aat/full.zip`
+
+    `unzip full.zip`
 
 * Push the content to Blazegraph under the context of something like http://vocab.getty.edu/aat. This commend should be like:
 
