@@ -1,4 +1,23 @@
 # Install Blazegraph under Tomcat
+## Development Blazegraph
+
+You can use ldfjetty in your ruby project. To use this, add the following to your gemfile:
+
+`gem 'ldfwrapper', github: 'boston-library/ldf-wrapper', branch: "master"`
+
+Once installed, you can do the following to install and then control an instance:
+
+`rake ldfjetty:install`
+
+`rake ldfjetty:start`
+
+`rake ldfjetty:config`
+
+`rake ldfjetty:stop`
+
+A marmotta and blazegraph instance should be available at: [http://localhost:8988](http://localhost:8988). For further information, see [https://github.com/ActiveTriples/linked-data-fragments#blazegraph](https://github.com/ActiveTriples/linked-data-fragments#blazegraph) or [https://github.com/boston-library/ldf-wrapper](https://github.com/boston-library/ldf-wrapper)
+
+## Production Blazegraph
 * Get the war file (​https://sourceforge.net/projects/bigdata/files/bigdata/2.1.4/):
 
 `wget https://downloads.sourceforge.net/project/bigdata/bigdata/2.1.4/blazegraph.war?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fbigdata%2Ffiles%2Fbigdata%2F2.1.4%2F&ts=1490662771&use_mirror=cytranet`
